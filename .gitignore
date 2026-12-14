@@ -1,0 +1,32 @@
+# Gradle & Kotlin 빌드 캐시 / 산출물
+.gradle/
+.kotlin/
+build/
+**/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# 로컬 SDK 및 환경 설정
+local.properties
+
+# IDE 설정 (Android Studio / IntelliJ / VS Code / Antigravity)
+*.iml
+.idea/
+.vscode/
+
+# 네이티브 빌드 & 디버그
+.externalNativeBuild/
+.cxx/
+captures/
+*.hprof
+*.log
+
+# 서명 키 (보안)
+*.jks
+*.keystore
+
+# OS 메타데이터
+.DS_Store
+Thumbs.db
